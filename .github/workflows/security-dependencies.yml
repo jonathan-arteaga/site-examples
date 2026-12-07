@@ -1,11 +1,7 @@
 name: Security Dependencies
 
 on:
-  pull_request:
-  push:
-    branches: [main]
-  schedule:
-    - cron: '41 4 * * 1'
+  workflow_dispatch:
 
 permissions:
   contents: read
